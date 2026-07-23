@@ -137,15 +137,11 @@ your own training run will produce results specific to your dataset.)*
 
 ---
 
-## 🖼️ Example Output
+## 📸 Example Output
 
-| Input Week 1 | Input Week 3 | SSIM Difference Map |
-|---|---|---|
-| `screenshots/input1.png` | `screenshots/input2.png` | `screenshots/ssim_diff.png` |
+The image below shows the segmentation outputs from two drone images and the SSIM-based difference map used to identify construction progress.
 
-*(Add your own screenshots to the `screenshots/` folder — see
-`screenshots/README.md` for exactly what to capture.)*
-
+![Pipeline Output](screenshots/ssim_diff.png)
 ---
 
 ## 🔭 Future Work
