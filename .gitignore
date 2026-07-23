@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Model weights & large artifacts
+models/*.h5
+models/*.hdf5
+models/*.pb
+outputs/*
+!outputs/.gitkeep
+
+# Dataset (large binary files — track via README or Git LFS instead)
+dataset/images/*
+dataset/masks/*
+!dataset/images/.gitkeep
+!dataset/masks/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
