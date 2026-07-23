@@ -93,7 +93,7 @@ DroneVision/
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/<your-username>/DroneVision.git
+git clone https://github.com/anuroop258/Dronevision.git
 cd DroneVision
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
