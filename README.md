@@ -1,4 +1,5 @@
-# DroneVision — Drone-Based Construction Monitoring
+# DroneVision
+AI-Powered Drone-Based Construction Monitoring using ResNet-U-Net and SSIM
 
 An AI-powered pipeline that uses drone aerial imagery to monitor road construction
 progress. The system combines a **ResNet encoder + U-Net decoder** for semantic
