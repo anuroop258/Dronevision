@@ -6,14 +6,7 @@ progress. The system combines a **ResNet encoder + U-Net decoder** for semantic
 road segmentation with **SSIM (Structural Similarity Index)**-based change
 detection to visualize construction progress between two points in time.
 
-> **Note on provenance:** This repository is an original implementation built
-> from the design and methodology described in the accompanying project report
-> (*"Drone-Based Construction Monitoring"*, Vasavi College of Engineering,
-> 2024–2025). It is not a copy of a pre-existing private codebase — it was
-> written to realize the architecture, pipeline, and evaluation approach the
-> report describes.
-
----
+> **About this repository:** This repository contains a complete implementation of the methodology presented in our academic project on drone-based construction monitoring. It demonstrates the project architecture, semantic segmentation pipeline, and SSIM-based change detection for educational and portfolio purposes.
 
 ## 🚀 What it does
 
